@@ -1,0 +1,94 @@
+.custom-nav {
+    background-color: #0f0f0f;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+.btn-search {
+    background-color: white;
+    color: black;
+    border: 1px solid white;
+}
+
+.btn-search:hover {
+    background: #f2f2f2;
+}
+
+.hero {
+    position: relative;
+
+}
+
+.shop-btn {
+    position: absolute;
+    opacity: 0;
+    top: 60%;
+    left: 47%;
+
+}
+
+.popular-searches {
+    background-color: #f5f5f5;
+    font-size: 14px;
+    margin: 0;
+}
+
+.search-links {
+    color: #666;
+}
+
+.search-links span,
+.search-links {
+    cursor: pointer;
+}
+
+.search-links:hover {
+    color: black;
+}
+
+.products {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.popular-searches {
+    margin-top: 0 !important;
+    padding-top: 5px !important;
+}
+
+.row {
+    margin-bottom: 0 !important;
+}
+
+.footer {
+    background-color: #111;
+}
+
+.footer ul li {
+    margin-bottom: 6px;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.footer ul li:hover {
+    color: #fff;
+}
+
+.popular-searches {
+    background: #f8f9fa;
+    font-size: 13px;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
